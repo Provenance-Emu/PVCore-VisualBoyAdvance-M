@@ -1,0 +1,4 @@
+[submodule "Sources/libvisualboyadvance/visualboyadvance-m"]
+	path = Sources/libvisualboyadvance/visualboyadvance-m
+	url = https://github.com/Provenance-Emu/visualboyadvance-m.git
+	branch = Provenance-master
