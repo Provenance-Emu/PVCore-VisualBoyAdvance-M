@@ -203,7 +203,7 @@ let package = Package(
             targets: ["PVVisualBoyAdvance"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/Provenance-Emu/PVCoreSDK.git", revision: "d5d70abd130d17c94cae0d6bb0a95831d31c5f1e"),
+        .package(url: "https://github.com/Provenance-Emu/PVCoreSDK.git", revision: "a703dd07edb013c47d1de81c2feca31703f44e43"),
         .package(url: "https://github.com/Provenance-Emu/PVPlists.git", exact: "1.0.0"),
         .package(url: "https://github.com/Provenance-Emu/PVLogging.git", .upToNextMinor(from: "1.0.1")),
 
